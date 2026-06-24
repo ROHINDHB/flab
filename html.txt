@@ -1,0 +1,16 @@
+<html>
+<head>
+<title> newspaper x
+</title>
+</head>
+<body> 
+<center><h1>marquee>
+<style> background-color:blue
+        paddin:10px width:100; polimer news,marquee,<>/h1 
+ today Chennai govtschool was closed because due to heavy rain ,so schools was suddenly close in 7:45 am.
+ today football match Argentina vs Portugal ,messi trained well,ronaldo is fitness freak.
+ <br>
+<a href="newspaper x"> next page</a>
+<br>
+</body>
+</html>
